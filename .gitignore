@@ -6,15 +6,17 @@ venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-
 # Large AI model files (never push these to GitHub)
 *.onnx
 *.onnx.json
 voices/
 
 # Generated audio outputs
-output/*.wav
-words/*.wav
+*.mp3
+*.wav
 
 # OS junk
 .DS_Store
+
+output/
+words/
