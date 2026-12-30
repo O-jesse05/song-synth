@@ -1,0 +1,8 @@
+librosa 
+pyworld
+soundfile 
+numpy
+pydub 
+piper-tts
+pytest
+

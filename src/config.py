@@ -1,0 +1,3 @@
+SAMPLE_RATE = 44100
+WORDS_DIR = "words"
+OUTPUT_DIR = "output"
